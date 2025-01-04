@@ -3,6 +3,10 @@ Welcome to the cool-batch-programs- wiki!
 This is solely made to tell you what the programs in this repository do upon execution. All of these are inspired by QuietCoder from Pakistan, so shoutout to him :)
 
 
+ABRAXAS.BAT
+
+A recall to the MS-DOS virus of the same name. It does the exact same thing as the latter, minus the ascending sound scale (cuz i cannot add sounds to a batchscript you dummy :v) 
+
 
 ANIMATEY.BAT
 
